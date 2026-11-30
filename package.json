@@ -1,7 +1,7 @@
 {
   "name": "pstack-faithful",
   "private": true,
-  "version": "0.15.48+codex.1.005d8f6e8ec0",
+  "version": "0.15.49+codex.1.4d5593ed7f5d",
   "type": "module",
   "scripts": {
     "build": "node tools/generate.mjs",

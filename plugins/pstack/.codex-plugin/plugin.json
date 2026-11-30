@@ -1,6 +1,6 @@
 {
   "name": "pstack",
-  "version": "0.15.48+codex.1.005d8f6e8ec0",
+  "version": "0.15.49+codex.1.4d5593ed7f5d",
   "description": "Current original pstack by Lauren Tan, with a thin Codex compatibility overlay.",
   "author": {
     "name": "Lauren Tan; Codex overlay by Pattaraprach"
