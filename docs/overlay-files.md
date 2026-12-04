@@ -29,6 +29,7 @@ Regenerate with `npm run build`. All original files are copied unchanged except 
 - `skills/maintain-verification-skill/SKILL.md`. Adds only the Codex adapter preamble.
 - `skills/make-bot-ui/SKILL.md`. Adds only the Codex adapter preamble.
 - `skills/no-comments/SKILL.md`. Adds only the Codex adapter preamble.
+- `skills/no-prose/SKILL.md`. Adds only the Codex adapter preamble.
 - `skills/poteto-help/SKILL.md`. Adds only the Codex adapter preamble.
 - `skills/poteto-mode/SKILL.md`. Adds only the Codex adapter preamble.
 - `skills/principle-attack-the-premise/SKILL.md`. Adds only the Codex adapter preamble.
